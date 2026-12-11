@@ -1,0 +1,11 @@
+# Cinematic shot template
+- Purpose:
+- Duration and skip policy:
+- Shot number:
+- Camera position / lens feel:
+- Subject action:
+- Lighting / environment:
+- Audio cue:
+- Transition:
+- Player-control handoff:
+- Interruption/cleanup behaviour:

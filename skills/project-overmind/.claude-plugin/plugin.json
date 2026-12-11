@@ -1,0 +1,12 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "project-overmind",
+  "version": "0.1.0",
+  "description": "Project Overmind: a senior Roblox studio in one skill. Original design, server-authoritative Luau, Blender pipeline, UI, VFX, testing, ethical monetization and honest status reporting.",
+  "author": {
+    "name": "tonyplayz"
+  },
+  "skills": [
+    "./"
+  ]
+}

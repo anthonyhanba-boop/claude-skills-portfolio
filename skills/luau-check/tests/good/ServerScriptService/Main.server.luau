@@ -1,0 +1,6 @@
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Players = game:GetService("Players")
+local Config = require(ReplicatedStorage.Shared.Config)
+Players.PlayerAdded:Connect(function(player: Player)
+	player:SetAttribute("Coins", Config.clamp(50))
+end)
